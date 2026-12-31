@@ -1,0 +1,644 @@
+/* 知华科技（上海如静知华信息科技有限公司） · https://www.zhuatech.cn/ · 商业授权微信 zhuatech / zhuatech2 */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #162c41;
+  font:
+    14px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Microsoft Yahei",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 24px;
+}
+h2 {
+  font-size: 17px;
+}
+strong {
+  font-size: 20px;
+}
+b,
+strong,
+h1,
+h2 {
+  font-weight: 600;
+}
+p {
+  margin: 4px 0;
+}
+small {
+  font-size: 14px;
+  font-weight: 400;
+}
+.wrap {
+  width: min(1140px, 94%);
+  margin: auto;
+}
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.stack {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.push {
+  flex: 1;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #dde4ea;
+}
+header .wrap {
+  min-height: 64px;
+}
+.brand {
+  color: #134875;
+  font-weight: 600;
+  font-size: 18px;
+  gap: 8px;
+}
+.brand img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+header b {
+  border-left: 1px solid #ccd5df;
+  padding-left: 12px;
+}
+nav.row {
+  gap: 20px;
+}
+nav a {
+  padding: 12px 0;
+  color: #354e63;
+}
+a,
+.blue,
+.link,
+strong {
+  color: #0061bf;
+  text-decoration: none;
+}
+.link {
+  padding: 0;
+  background: none;
+  border: 0;
+  min-height: 32px;
+}
+.good,
+[role="status"] {
+  color: #087054;
+}
+.warn,
+[role="alert"] {
+  color: #ac3c15;
+}
+.muted,
+article span,
+small,
+.detail p,
+.brief span {
+  color: #516577;
+}
+input,
+button,
+select {
+  font: inherit;
+  border: 1px solid #bdccd9;
+  border-radius: 4px;
+  background: white;
+  color: inherit;
+  min-height: 40px;
+  max-width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+}
+button,
+a {
+  cursor: pointer;
+  transition:
+    background-color 0.14s ease,
+    color 0.14s ease;
+}
+button:hover,
+a:hover {
+  color: #0055ae;
+  border-color: #0061bf;
+}
+.primary {
+  color: white;
+  background: #0064c8;
+  border-color: #0064c8;
+  padding-inline: 20px;
+}
+.primary:hover {
+  background: #004f9f;
+  color: white;
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid #276fc6;
+  outline-offset: 2px;
+}
+nav {
+  margin-left: auto;
+}
+.between,
+.record.row {
+  justify-content: space-between;
+}
+main.wrap {
+  padding: 28px 0 52px;
+  overflow-wrap: anywhere;
+}
+.heading {
+  margin-bottom: 20px;
+}
+.primary:is(a),
+.file {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  min-height: 40px;
+  cursor: pointer;
+}
+.file {
+  position: relative;
+  border: 1px solid #b0c6dc;
+  padding-inline: 12px;
+  background: white;
+  overflow: hidden;
+}
+.file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.file:focus-within {
+  outline: 2px solid #0064c8;
+}
+label input:not([type="checkbox"]),
+label select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+input[type="checkbox"] {
+  min-height: 0;
+  accent-color: #0064c8;
+  margin: 0 4px 0 0;
+}
+.booking {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1040px;
+  margin: auto;
+  align-items: start;
+}
+aside,
+.application,
+.sign,
+.check,
+.ticket,
+.records,
+.panel {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #dbe3ed;
+  min-width: 0;
+}
+aside {
+  overflow: hidden;
+}
+.park {
+  background: #e9f2fc;
+  padding: 0 20px 20px;
+}
+.park svg {
+  width: calc(100% + 40px);
+  display: block;
+  margin: 0 -20px 16px;
+}
+.park h1 {
+  font-size: 21px;
+}
+.aside-info {
+  padding: 20px;
+}
+.aside-info p:not(:first-child) {
+  margin-top: 20px;
+}
+.aside-info p:last-child {
+  border-top: 1px solid #dbe3ed;
+  padding-top: 16px;
+  color: #516577;
+}
+.application,
+.panel {
+  padding: 24px 28px;
+}
+.application h2 {
+  border-top: 1px solid #e0e6ec;
+  padding-top: 16px;
+}
+.days {
+  display: grid;
+  grid-auto-columns: calc((100% - 48px) / 7);
+  grid-auto-flow: column;
+  gap: 8px;
+  overflow: auto;
+  padding: 4px;
+  margin: 4px -4px -4px;
+}
+.days button,
+.slots button {
+  padding: 8px 4px;
+  line-height: 1.45;
+}
+.days button {
+  background: #f6f8fa;
+  border-color: transparent;
+}
+.days button.selected,
+.slots button.selected {
+  background: #edf5ff;
+  color: #005cb8;
+  border-color: #0064c8;
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+small {
+  display: block;
+  font-size: 12px;
+}
+.selected small {
+  color: #005cb8;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.companion input {
+  flex: 1;
+}
+.companion {
+  margin-bottom: 8px;
+}
+.consent {
+  font-size: 13px;
+  color: #4a6177;
+}
+.application > .row:last-of-type {
+  border-top: 1px solid #dde4ea;
+  padding-top: 16px;
+}
+.sign {
+  max-width: 380px;
+  margin: 8vh auto;
+  padding: 32px;
+}
+.check {
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.check b {
+  font-size: 17px;
+}
+.check input:not([type="file"]) {
+  flex: 1;
+  max-width: 380px;
+}
+.check > div {
+  margin-right: 16px;
+}
+.check small {
+  color: #087054;
+  font-size: 14px;
+}
+.tools input[type="search"] {
+  width: 300px;
+}
+.tabs {
+  margin: 16px 0;
+  gap: 4px;
+}
+.tabs button {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.tabs .chosen,
+nav .chosen {
+  color: #005bb9;
+  font-weight: 600;
+  box-shadow: inset 0 -2px #0064c8;
+}
+.record {
+  padding: 16px 20px;
+}
+.record + .record {
+  border-top: 1px solid #dfe5ec;
+}
+.record:hover {
+  background: #f8fbfe;
+}
+.record .details {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1.12fr 1fr;
+  align-items: center;
+  gap: 12px;
+}
+.controls {
+  grid-column: 4;
+  justify-content: end;
+  grid-row: 1;
+}
+.top {
+  margin-bottom: 12px;
+}
+.state {
+  font-size: 13px;
+  background: #edf2f6;
+  color: #475f74;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+.pending {
+  background: #fff3da;
+  color: #825200;
+}
+.approved {
+  background: #e6f2ff;
+  color: #005db9;
+}
+.inside {
+  background: #def5ee;
+  color: #07654f;
+}
+.details p,
+.details h2 span {
+  font-size: 14px;
+  color: #506477;
+  font-weight: 400;
+}
+.passes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 328px), 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.ticket {
+  max-width: 480px;
+  width: 100%;
+  margin: auto;
+  padding: 20px;
+}
+.ticket .top,
+.bottom {
+  justify-content: space-between;
+}
+.ticket .top {
+  border-bottom: 1px dashed #c4d2dd;
+  padding-bottom: 16px;
+}
+.qr {
+  text-align: center;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #dbe3ed;
+}
+.qr canvas,
+.qr strong {
+  display: block;
+  margin: auto;
+}
+.qr strong {
+  letter-spacing: 2px;
+}
+.ticket .details > div + div,
+.bottom {
+  margin-top: 16px;
+}
+.empty {
+  padding: 52px 8px;
+  text-align: center;
+}
+.records:empty {
+  display: none;
+}
+dialog {
+  padding: 24px;
+  color: inherit;
+  border: 0;
+  border-radius: 8px;
+  max-height: 94dvh;
+  width: min(440px, 94vw);
+}
+dialog::backdrop {
+  background: #0d263f66;
+}
+.summary {
+  background: #f1f6fc;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+main > [role] {
+  margin-bottom: 16px;
+}
+@media (max-width: 960px) {
+  .booking {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .application {
+    padding: 20px;
+  }
+  .slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .record .details {
+    grid-template-columns: 1fr 1fr;
+  }
+  .controls {
+    grid-row: auto;
+    grid-column: auto;
+    justify-content: start;
+  }
+  .days {
+    grid-auto-columns: 72px;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    width: 92%;
+  }
+  header .wrap {
+    padding-top: 12px;
+    gap: 8px;
+  }
+  nav.row {
+    width: 100%;
+    font-size: 13px;
+    gap: 12px;
+  }
+  nav a {
+    padding: 8px 0;
+  }
+  main.wrap {
+    padding-top: 16px;
+  }
+  .booking {
+    display: block;
+  }
+  .aside-info {
+    display: none;
+  }
+  .park {
+    position: relative;
+    padding: 16px 36% 16px 16px;
+  }
+  .park svg {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 36%;
+    margin: 0;
+  }
+  .park h1,
+  h1 {
+    font-size: 20px;
+  }
+  .park p {
+    font-size: 13px;
+  }
+  .application {
+    padding: 16px;
+    margin-top: 12px;
+  }
+  .slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pair {
+    gap: 12px;
+  }
+  .pair input {
+    padding: 8px;
+  }
+  .check {
+    padding: 16px;
+    gap: 8px;
+  }
+  .check > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+  }
+  .check input:not([type="file"]) {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .record {
+    padding: 16px;
+  }
+  .tabs button {
+    font-size: 13px;
+    padding-inline: 8px;
+  }
+  .record .details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .panel {
+    padding: 16px;
+  }
+  .heading {
+    gap: 8px;
+  }
+  .heading .row {
+    gap: 8px;
+  }
+  .primary {
+    padding-inline: 16px;
+  }
+  .consent {
+    line-height: 1.65;
+  }
+  .days {
+    grid-auto-columns: 64px;
+  }
+  .details {
+    gap: 8px;
+  }
+  .controls:empty {
+    display: none;
+  }
+  dialog {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  a,
+  button {
+    transition: none;
+  }
+}
+
+header nav a:not(.chosen) {
+  color: #354e63;
+}
+main.wrap a.primary,
+main.wrap a.primary:hover {
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .days {
+    grid-auto-columns: calc((100% - 24px) / 4);
+    scroll-snap-type: x proximity;
+  }
+  .days button {
+    scroll-snap-align: start;
+  }
+  .consent {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+  .consent input {
+    flex-shrink: 0;
+  }
+  .check input[type="text"] {
+    width: 100%;
+  }
+  .details .controls {
+    gap: 8px;
+  }
+}
