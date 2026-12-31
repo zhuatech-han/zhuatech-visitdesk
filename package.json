@@ -1,0 +1,25 @@
+{
+  "name": "zhuatech-visitdesk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "verify": "node --check engine.js && node build.js && npm test",
+    "test:enterprise": "node test/enterprise.js",
+    "setup": "node scripts/init-env.js",
+    "backup": "node scripts/database.js backup"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0",
+    "playwright": "^1.66.1",
+    "pngjs": "7.0.0"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "知华 访客预约登记 · 来访预约、审核、扫码核验与出入登记",
+  "author": "上海如静知华信息科技有限公司",
+  "homepage": "https://www.zhuatech.cn/"
+}

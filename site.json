@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "江湾科技园",
+  "address": "江湾路 18 号 · 1 号楼南门",
+  "phone": "",
+  "notice": "到访时请出示通行码，同行人员一起办理入场",
+  "services": {
+    "A": "商务合作部",
+    "B": "人力资源部",
+    "C": "技术中心",
+    "D": "物业服务部"
+  },
+  "hosts": {
+    "A": "陈经理",
+    "B": "周老师",
+    "C": "许工",
+    "D": "林主管"
+  },
+  "mode": "team",
+  "capacity": 20,
+  "limit": 3,
+  "days": 7,
+  "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "companyRequired": false,
+  "plateEnabled": true,
+  "partyEnabled": true
+}
