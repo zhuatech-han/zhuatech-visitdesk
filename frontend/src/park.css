@@ -5,7 +5,7 @@
 body {
   margin: 0;
   background: #f5f7fa;
-  color: #162c41;
+  color: #333;
   font:
     14px/1.55 -apple-system,
     BlinkMacSystemFont,
@@ -67,7 +67,7 @@ header .wrap {
   min-height: 64px;
 }
 .brand {
-  color: #134875;
+  color: #0064c8;
   font-weight: 600;
   font-size: 18px;
   gap: 8px;
@@ -92,7 +92,7 @@ a,
 .blue,
 .link,
 strong {
-  color: #0061bf;
+  color: #0064c8;
   text-decoration: none;
 }
 .link {
@@ -120,8 +120,8 @@ input,
 button,
 select {
   font: inherit;
-  border: 1px solid #bdccd9;
-  border-radius: 4px;
+  border: 1px solid #dedede;
+  border-radius: 0;
   background: white;
   color: inherit;
   min-height: 40px;
@@ -139,7 +139,7 @@ a {
 button:hover,
 a:hover {
   color: #0055ae;
-  border-color: #0061bf;
+  border-color: #0064c8;
 }
 .primary {
   color: white;
@@ -178,7 +178,7 @@ main.wrap {
 .file {
   display: inline-flex;
   align-items: center;
-  border-radius: 4px;
+  border-radius: 0;
   min-height: 40px;
   cursor: pointer;
 }
@@ -388,7 +388,7 @@ nav .chosen {
   font-size: 13px;
   background: #edf2f6;
   color: #475f74;
-  border-radius: 4px;
+  border-radius: 0;
   padding: 2px 8px;
 }
 .pending {
@@ -496,7 +496,7 @@ main > [role] {
     grid-auto-columns: 72px;
   }
 }
-@media (max-width: 760px) {
+@media (max-width: 720px) {
   .wrap {
     width: 92%;
   }
@@ -619,7 +619,7 @@ main.wrap a.primary,
 main.wrap a.primary:hover {
   color: #fff;
 }
-@media (max-width: 760px) {
+@media (max-width: 720px) {
   .days {
     grid-auto-columns: calc((100% - 24px) / 4);
     scroll-snap-type: x proximity;
@@ -640,5 +640,212 @@ main.wrap a.primary:hover {
   }
   .details .controls {
     gap: 8px;
+  }
+}
+
+body {
+  font:
+    12px/1.5 Arial,
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  color: #333;
+  background: white;
+}
+h1 {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+h2 {
+  font-size: 16px;
+  font-weight: 500;
+}
+small,
+.details p,
+.details h2 span,
+.muted {
+  font-size: 12px;
+  color: #666;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 30;
+  border-bottom: 1px solid #dedede;
+}
+header .wrap {
+  min-height: 49px;
+  width: auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+header .brand {
+  color: #0064c8;
+}
+header .brand img {
+  width: 24px;
+  height: 24px;
+}
+header nav .chosen {
+  color: #0070cc;
+}
+header nav a {
+  padding-block: 8px;
+}
+main.wrap {
+  padding-top: 16px;
+}
+button,
+input:not([type="checkbox"], [type="radio"], [type="file"]),
+select,
+.file,
+main.wrap a.primary {
+  min-height: 32px;
+  height: 32px;
+  border-radius: 0;
+  padding-block: 0;
+}
+.primary {
+  background: #0070cc;
+  border-color: #0070cc;
+}
+.sign {
+  max-width: 448px;
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 32px;
+}
+.sign h1 {
+  font-size: 20px;
+}
+.record .state,
+.ticket .state,
+.state {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 400;
+  background: none;
+  color: #333;
+  border: 0;
+  padding: 0;
+}
+.state:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8c8c8c;
+}
+.state:is(.approved, .inside, .active):before {
+  background: #0064c8;
+}
+.state:is(.held, .pending):before {
+  background: #e6a23c;
+}
+.state:is(.rejected, .overdue):before {
+  background: #d93026;
+}
+.state:is(.departed, .done, .returned):before {
+  background: #28a745;
+}
+@media (max-width: 1000px) {
+  header .wrap {
+    padding-inline: 16px;
+    gap: 8px;
+  }
+  nav.row {
+    gap: 12px;
+  }
+}
+@media (max-width: 720px) {
+  header .wrap {
+    padding: 0 8px;
+    gap: 8px;
+    min-height: 49px;
+    flex-wrap: nowrap;
+  }
+  header .brand {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  header .brand img {
+    display: none;
+  }
+  header b {
+    white-space: nowrap;
+    font-size: 12px;
+  }
+  main.wrap {
+    width: 100%;
+    padding-inline: 12px;
+  }
+  main h1 {
+    font-size: 16px;
+  }
+  .controls button,
+  .controls a {
+    min-height: 40px;
+    min-width: 44px;
+  }
+  dialog {
+    max-width: 95vw;
+  }
+}
+@media (max-width: 420px) {
+  header .wrap > b {
+    display: none;
+  }
+}
+
+.menu-toggle,
+.menu-shade {
+  display: none;
+}
+@media (max-width: 720px) {
+  header .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    width: 32px;
+    flex: none;
+  }
+  header .wrap nav.row {
+    display: none;
+    position: fixed;
+    inset: 50px auto 0 0;
+    width: 180px;
+    background: #f7f8fa;
+    overflow-y: auto;
+    z-index: 2;
+    margin: 0;
+  }
+  header .wrap nav.open {
+    display: block;
+  }
+  header .wrap nav :is(a, button) {
+    width: 100%;
+    height: 40px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    font-size: 12px;
+  }
+  header .wrap nav a.chosen {
+    background: #e9f3fc;
+    box-shadow: inset 3px 0 #0070cc;
+  }
+  .menu-shade {
+    display: block;
+    position: fixed;
+    inset: 50px 0 0;
+    background: #0003;
+    z-index: 1;
   }
 }

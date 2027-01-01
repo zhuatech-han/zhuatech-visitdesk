@@ -304,14 +304,24 @@ async function save() {
     }[data.op];
   });
 }
+const navigationOpen = ref(false);
 </script>
 <template>
-  <header>
+  <header @keydown.esc="navigationOpen = false" @click="navigationOpen = false">
     <div class="wrap row">
+      <button
+        class="menu-toggle"
+        aria-controls="product-menu"
+        aria-label="导航菜单"
+        :aria-expanded="navigationOpen"
+        @click.stop="navigationOpen = !navigationOpen"
+      >
+        <i class="next-icon next-icon-menu next-medium" aria-hidden="true"></i>
+      </button>
       <a href="#apply" class="brand row"
         ><img :src="'/brand/logo.jpg'" alt="" />知华科技</a
       ><b>访客预约</b>
-      <nav class="row">
+      <nav id="product-menu" class="row" :class="{ open: navigationOpen }">
         <a
           v-for="(label, k) in {
             apply: '来访登记',
@@ -335,6 +345,7 @@ async function save() {
         </button>
       </nav>
     </div>
+    <div v-if="navigationOpen" class="menu-shade"></div>
   </header>
   <main class="wrap">
     <div
